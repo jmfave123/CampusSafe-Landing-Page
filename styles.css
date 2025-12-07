@@ -363,6 +363,39 @@ nav a:hover {
     transform: translateY(-10%);
 }
 
+.security {
+    padding: 4.5rem 0;
+}
+
+.security-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2.5rem;
+    align-items: center;
+}
+
+.security h2 {
+    font-family: 'Poppins', sans-serif;
+    font-size: clamp(2rem, 4vw, 2.8rem);
+    color: var(--text-dark);
+    margin: 0.75rem 0 1rem;
+}
+
+.security-actions {
+    margin-top: 1.5rem;
+}
+
+.security-media img {
+    border-radius: 18px;
+    border: 1px solid var(--border);
+    box-shadow: 0 25px 50px rgba(12, 25, 50, 0.12);
+}
+
+.security-media {
+    display: flex;
+    justify-content: center;
+}
+
 .site-footer {
     border-top: 1px solid var(--border);
     padding: 2rem 0;
